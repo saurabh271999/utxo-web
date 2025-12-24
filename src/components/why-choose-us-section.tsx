@@ -7,32 +7,38 @@ export default function WhyChooseUsSection() {
     {
       icon: "🚀",
       title: "Expert Team",
-      description: "Our skilled professionals bring years of experience in cutting-edge technologies and industry best practices.",
+      description:
+        "Our skilled professionals bring years of experience in cutting-edge technologies and industry best practices.",
     },
     {
       icon: "⚡",
       title: "Fast Delivery",
-      description: "We understand the importance of time and deliver projects on schedule without compromising quality.",
+      description:
+        "We understand the importance of time and deliver projects on schedule without compromising quality.",
     },
     {
       icon: "💡",
       title: "Innovative Solutions",
-      description: "We leverage the latest technologies and creative approaches to solve complex business challenges.",
+      description:
+        "We leverage the latest technologies and creative approaches to solve complex business challenges.",
     },
     {
       icon: "🎯",
       title: "Client-Centric",
-      description: "Your success is our priority. We work closely with you to understand and exceed your expectations.",
+      description:
+        "Your success is our priority. We work closely with you to understand and exceed your expectations.",
     },
     {
       icon: "🔒",
       title: "Secure & Reliable",
-      description: "We implement robust security measures and follow industry standards to protect your data and applications.",
+      description:
+        "We implement robust security measures and follow industry standards to protect your data and applications.",
     },
     {
       icon: "📈",
       title: "Scalable Solutions",
-      description: "Our solutions grow with your business, ensuring long-term value and adaptability to changing needs.",
+      description:
+        "Our solutions grow with your business, ensuring long-term value and adaptability to changing needs.",
     },
   ];
 
@@ -50,7 +56,8 @@ export default function WhyChooseUsSection() {
             Why <span className="text-[#24a556]">Choose Us</span>
           </h2>
           <p className="text-gray-600 text-base md:text-lg max-w-3xl mx-auto">
-            We combine technical expertise with creative innovation to deliver exceptional results that drive your business forward.
+            We combine technical expertise with creative innovation to deliver
+            exceptional results that drive your business forward.
           </p>
         </motion.div>
 
@@ -78,4 +85,3 @@ export default function WhyChooseUsSection() {
     </section>
   );
 }
-

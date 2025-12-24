@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { SearchOutlined, MenuOutlined, CloseOutlined } from "@ant-design/icons";
+
 import Link from "next/link";
 import Image from "next/image";
 import Marquee from "react-fast-marquee";
@@ -24,8 +25,10 @@ export default function Navbar() {
     "Consulting",
     "About Us",
     "Contact",
-  ].filter(item => 
-    searchQuery === "" || item.toLowerCase().includes(searchQuery.toLowerCase())
+  ].filter(
+    (item) =>
+      searchQuery === "" ||
+      item.toLowerCase().includes(searchQuery.toLowerCase())
   );
 
   // Focus input when search opens
@@ -150,7 +153,7 @@ export default function Navbar() {
       </motion.div>
 
       {/* Sticky Navbar */}
-      <motion.nav 
+      <motion.nav
         variants={containerVariants}
         initial="hidden"
         animate="visible"
@@ -178,10 +181,14 @@ export default function Navbar() {
               initial="hidden"
               animate="visible"
             >
-                <Link 
-                  href={link.href} 
-                  className={`${link.isActive ? 'text-[#24a556] font-medium' : 'text-black font-normal'} text-sm lg:text-base hover:text-gray-700 hover:underline transition-all`}
-                >
+              <Link
+                href={link.href}
+                className={`${
+                  link.isActive
+                    ? "text-[#24a556] font-medium"
+                    : "text-black font-normal"
+                } text-sm lg:text-base hover:text-gray-700 hover:underline transition-all`}
+              >
                 {link.label}
               </Link>
             </motion.div>
@@ -191,16 +198,19 @@ export default function Navbar() {
         {/* Right side icons */}
         <div className="flex items-center gap-4">
           {/* Search Icon - Hidden on mobile, visible on md and up */}
-          <motion.div 
+          <motion.div
             variants={searchVariants}
             initial="hidden"
             animate="visible"
             onClick={() => setIsSearchOpen(true)}
             className="hidden md:block cursor-pointer hover:opacity-70 transition-opacity"
           >
-            <SearchOutlined className="text-lg sm:text-xl" style={{ color: '#000000' }} />
+            <SearchOutlined
+              className="text-lg sm:text-xl"
+              style={{ color: "#000000" }}
+            />
           </motion.div>
-          
+
           {/* Hamburger Menu Button - Visible on mobile, hidden on md and up */}
           <motion.button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -218,7 +228,10 @@ export default function Navbar() {
                   exit={{ rotate: 90, opacity: 0 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <CloseOutlined className="text-xl" style={{ color: '#000000' }} />
+                  <CloseOutlined
+                    className="text-xl"
+                    style={{ color: "#000000" }}
+                  />
                 </motion.div>
               ) : (
                 <motion.div
@@ -228,7 +241,10 @@ export default function Navbar() {
                   exit={{ rotate: -90, opacity: 0 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <MenuOutlined className="text-xl" style={{ color: '#000000' }} />
+                  <MenuOutlined
+                    className="text-xl"
+                    style={{ color: "#000000" }}
+                  />
                 </motion.div>
               )}
             </AnimatePresence>
@@ -254,9 +270,13 @@ export default function Navbar() {
                 initial="hidden"
                 animate="visible"
               >
-                <Link 
-                  href={link.href} 
-                  className={`${link.isActive ? 'text-[#24a556] font-medium' : 'text-black font-normal'} text-base hover:text-gray-700 hover:underline transition-all`}
+                <Link
+                  href={link.href}
+                  className={`${
+                    link.isActive
+                      ? "text-[#24a556] font-medium"
+                      : "text-black font-normal"
+                  } text-base hover:text-gray-700 hover:underline transition-all`}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {link.label}
@@ -283,7 +303,7 @@ export default function Navbar() {
                 setSearchQuery("");
               }}
             />
-            
+
             {/* Search Modal */}
             <motion.div
               initial={{ opacity: 0, scale: 0.9, y: -20 }}
@@ -353,7 +373,7 @@ export default function Navbar() {
                     animate={{ opacity: 1 }}
                     className="px-6 py-8 text-center text-gray-500"
                   >
-                    No results found for "{searchQuery}"
+                    No results found for `{searchQuery}`
                   </motion.div>
                 )}
 
@@ -375,4 +395,3 @@ export default function Navbar() {
     </>
   );
 }
-

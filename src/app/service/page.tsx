@@ -1,57 +1,66 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Navbar from "../../components/navbar";
+import Navbar from "@/src/components/navbar";
 
 const services = [
-  { 
-    icon: "🌐", 
-    title: "Website", 
-    description: "We provide beautiful and responsive websites for your business that engage your audience and drive results."
+  {
+    icon: "🌐",
+    title: "Website",
+    description:
+      "We provide beautiful and responsive websites for your business that engage your audience and drive results.",
   },
-  { 
-    icon: "📱", 
-    title: "Mobile App", 
-    description: "We provide beautiful mobile apps for your business, designed to deliver exceptional user experiences."
+  {
+    icon: "📱",
+    title: "Mobile App",
+    description:
+      "We provide beautiful mobile apps for your business, designed to deliver exceptional user experiences.",
   },
-  { 
-    icon: "🛒", 
-    title: "Ecommerce by Shopify", 
-    description: "We create stunning Shopify stores that help you sell products online with ease and style."
+  {
+    icon: "🛒",
+    title: "Ecommerce by Shopify",
+    description:
+      "We create stunning Shopify stores that help you sell products online with ease and style.",
   },
-  { 
-    icon: "📝", 
-    title: "WordPress", 
-    description: "We build powerful WordPress websites tailored to your business needs with modern design."
+  {
+    icon: "📝",
+    title: "WordPress",
+    description:
+      "We build powerful WordPress websites tailored to your business needs with modern design.",
   },
-  { 
-    icon: "💼", 
-    title: "CRM", 
-    description: "We develop custom CRM solutions to help you manage customer relationships effectively."
+  {
+    icon: "💼",
+    title: "CRM",
+    description:
+      "We develop custom CRM solutions to help you manage customer relationships effectively.",
   },
-  { 
-    icon: "🎨", 
-    title: "Web Designing", 
-    description: "We design beautiful and modern web interfaces that captivate your audience."
+  {
+    icon: "🎨",
+    title: "Web Designing",
+    description:
+      "We design beautiful and modern web interfaces that captivate your audience.",
   },
-  { 
-    icon: "🎬", 
-    title: "Video Editing", 
-    description: "We create professional video content that tells your brand story compellingly."
+  {
+    icon: "🎬",
+    title: "Video Editing",
+    description:
+      "We create professional video content that tells your brand story compellingly.",
   },
-  { 
-    icon: "📊", 
-    title: "Digital Marketing", 
-    description: "We help grow your business with strategic digital marketing campaigns."
+  {
+    icon: "📊",
+    title: "Digital Marketing",
+    description:
+      "We help grow your business with strategic digital marketing campaigns.",
   },
-  { 
-    icon: "📱", 
-    title: "Social Media Handling", 
-    description: "We manage your social media presence to build your brand and engage your audience."
+  {
+    icon: "📱",
+    title: "Social Media Handling",
+    description:
+      "We manage your social media presence to build your brand and engage your audience.",
   },
 ];
 
-export default function ProjectPage() {
+export default function ServicePage() {
   return (
     <>
       <Navbar />
@@ -65,15 +74,15 @@ export default function ProjectPage() {
               className="space-y-3 md:space-y-4"
             >
               <p className="text-sm md:text-base uppercase tracking-[0.25em] text-[#24a556] font-semibold">
-                Our Projects
+                Our Services
               </p>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900">
-                Real work we&apos;ve done for{" "}
-                <span className="text-[#24a556]">our clients</span>
+                All the ways we help{" "}
+                <span className="text-[#24a556]">grow your business</span>
               </h1>
               <p className="text-gray-600 text-sm md:text-base max-w-2xl">
-                A selection of projects where we&apos;ve delivered websites, apps, and
-                digital solutions that help businesses grow.
+                From modern websites and mobile apps to CRM systems and digital
+                marketing, we deliver complete solutions tailored to your brand.
               </p>
             </motion.div>
           </div>
@@ -107,5 +116,3 @@ export default function ProjectPage() {
     </>
   );
 }
-
-
